@@ -1,0 +1,1 @@
+Key.print_screen'h''i'Key.space'h''i'Key.space'd''f''b''S''G''H''I''R''G''F''G''F'Key.shiftKey.spaceKey.caps_lock'f''h''i'Key.space'h''e''l''l''o'Key.space'w''e''l''c''o''m''e'Key.space't''o'Key.space'p''y''t''h''o''n'Key.spaceKey.enterKey.backspaceKey.deleteKey.enterKey.enterKey.shift_r'\x02''\x02''\x16''\x16'Key.ctrl_l
